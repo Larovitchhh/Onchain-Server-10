@@ -1,0 +1,218 @@
+'Log files:
+/root/.npm/_logs/2025-11-12T20_32_07_665Z-debug-0.log
+
+# npm resolution error report
+
+While resolving: react-scripts@5.0.1
+Found: typescript@5.8.3
+node_modules/typescript
+  peer typescript@"5.8.3" from @farcaster/quick-auth@0.0.6
+  node_modules/@farcaster/quick-auth
+    @farcaster/quick-auth@"^0.0.6" from @farcaster/miniapp-sdk@0.2.1
+    node_modules/@farcaster/miniapp-sdk
+      @farcaster/miniapp-sdk@"^0.2.1" from the root project
+  peer typescript@">=5.3.3" from @solana/codecs-core@2.3.0
+  node_modules/@solana/codecs-core
+    @solana/codecs-core@"2.3.0" from @solana/codecs-numbers@2.3.0
+    node_modules/@solana/codecs-numbers
+      @solana/codecs-numbers@"^2.1.0" from @solana/web3.js@1.98.4
+      node_modules/@solana/web3.js
+        @solana/web3.js@"^1.98.2" from @farcaster/miniapp-core@0.4.1
+        node_modules/@farcaster/miniapp-core
+          @farcaster/miniapp-core@"0.4.1" from @farcaster/miniapp-sdk@0.2.1
+          node_modules/@farcaster/miniapp-sdk
+            @farcaster/miniapp-sdk@"^0.2.1" from the root project
+  peer typescript@">=5.3.3" from @solana/codecs-numbers@2.3.0
+  node_modules/@solana/codecs-numbers
+    @solana/codecs-numbers@"^2.1.0" from @solana/web3.js@1.98.4
+    node_modules/@solana/web3.js
+      @solana/web3.js@"^1.98.2" from @farcaster/miniapp-core@0.4.1
+      node_modules/@farcaster/miniapp-core
+        @farcaster/miniapp-core@"0.4.1" from @farcaster/miniapp-sdk@0.2.1
+        node_modules/@farcaster/miniapp-sdk
+          @farcaster/miniapp-sdk@"^0.2.1" from the root project
+  peer typescript@">=5.3.3" from @solana/errors@2.3.0
+  node_modules/@solana/errors
+    @solana/errors@"2.3.0" from @solana/codecs-core@2.3.0
+    node_modules/@solana/codecs-core
+      @solana/codecs-core@"2.3.0" from @solana/codecs-numbers@2.3.0
+      node_modules/@solana/codecs-numbers
+        @solana/codecs-numbers@"^2.1.0" from @solana/web3.js@1.98.4
+        node_modules/@solana/web3.js
+          @solana/web3.js@"^1.98.2" from @farcaster/miniapp-core@0.4.1
+          node_modules/@farcaster/miniapp-core
+            @farcaster/miniapp-core@"0.4.1" from @farcaster/miniapp-sdk@0.2.1
+            node_modules/@farcaster/miniapp-sdk
+              @farcaster/miniapp-sdk@"^0.2.1" from the root project
+    @solana/errors@"2.3.0" from @solana/codecs-numbers@2.3.0
+    node_modules/@solana/codecs-numbers
+      @solana/codecs-numbers@"^2.1.0" from @solana/web3.js@1.98.4
+      node_modules/@solana/web3.js
+        @solana/web3.js@"^1.98.2" from @farcaster/miniapp-core@0.4.1
+        node_modules/@farcaster/miniapp-core
+          @farcaster/miniapp-core@"0.4.1" from @farcaster/miniapp-sdk@0.2.1
+          node_modules/@farcaster/miniapp-sdk
+            @farcaster/miniapp-sdk@"^0.2.1" from the root project
+  peerOptional typescript@">=5.0.4" from abitype@1.1.1
+  node_modules/abitype
+    abitype@"^1.0.6" from ox@0.4.4
+    node_modules/ox
+      ox@"^0.4.4" from @farcaster/miniapp-core@0.4.1
+      node_modules/@farcaster/miniapp-core
+        @farcaster/miniapp-core@"0.4.1" from @farcaster/miniapp-sdk@0.2.1
+        node_modules/@farcaster/miniapp-sdk
+          @farcaster/miniapp-sdk@"^0.2.1" from the root project
+      ox@"^0.4.4" from @farcaster/miniapp-sdk@0.2.1
+      node_modules/@farcaster/miniapp-sdk
+        @farcaster/miniapp-sdk@"^0.2.1" from the root project
+  peer typescript@">= 2.7" from fork-ts-checker-webpack-plugin@6.5.3
+  node_modules/fork-ts-checker-webpack-plugin
+    fork-ts-checker-webpack-plugin@"^6.5.0" from react-dev-utils@12.0.1
+    node_modules/react-dev-utils
+      react-dev-utils@"^12.0.1" from react-scripts@5.0.1
+      node_modules/react-scripts
+        react-scripts@"5.0.1" from the root project
+  peerOptional typescript@">=5.4.0" from ox@0.4.4
+  node_modules/ox
+    ox@"^0.4.4" from @farcaster/miniapp-core@0.4.1
+    node_modules/@farcaster/miniapp-core
+      @farcaster/miniapp-core@"0.4.1" from @farcaster/miniapp-sdk@0.2.1
+      node_modules/@farcaster/miniapp-sdk
+        @farcaster/miniapp-sdk@"^0.2.1" from the root project
+    ox@"^0.4.4" from @farcaster/miniapp-sdk@0.2.1
+    node_modules/@farcaster/miniapp-sdk
+      @farcaster/miniapp-sdk@"^0.2.1" from the root project
+  peer typescript@">=2.8.0 || >= 3.2.0-dev || >= 3.3.0-dev || >= 3.4.0-dev || >= 3.5.0-dev || >= 3.6.0-dev || >= 3.6.0-beta || >= 3.7.0-dev || >= 3.7.0-beta" from tsutils@3.21.0
+  node_modules/tsutils
+    tsutils@"^3.21.0" from @typescript-eslint/eslint-plugin@5.62.0
+    node_modules/@typescript-eslint/eslint-plugin
+      @typescript-eslint/eslint-plugin@"^5.5.0" from eslint-config-react-app@7.0.1
+      node_modules/eslint-config-react-app
+        eslint-config-react-app@"^7.0.1" from react-scripts@5.0.1
+        node_modules/react-scripts
+          react-scripts@"5.0.1" from the root project
+      peerOptional @typescript-eslint/eslint-plugin@"^4.0.0 || ^5.0.0" from eslint-plugin-jest@25.7.0
+      node_modules/eslint-plugin-jest
+        eslint-plugin-jest@"^25.3.0" from eslint-config-react-app@7.0.1
+        node_modules/eslint-config-react-app
+          eslint-config-react-app@"^7.0.1" from react-scripts@5.0.1
+          node_modules/react-scripts
+            react-scripts@"5.0.1" from the root project
+    tsutils@"^3.21.0" from @typescript-eslint/type-utils@5.62.0
+    node_modules/@typescript-eslint/type-utils
+      @typescript-eslint/type-utils@"5.62.0" from @typescript-eslint/eslint-plugin@5.62.0
+      node_modules/@typescript-eslint/eslint-plugin
+        @typescript-eslint/eslint-plugin@"^5.5.0" from eslint-config-react-app@7.0.1
+        node_modules/eslint-config-react-app
+          eslint-config-react-app@"^7.0.1" from react-scripts@5.0.1
+          node_modules/react-scripts
+            react-scripts@"5.0.1" from the root project
+        peerOptional @typescript-eslint/eslint-plugin@"^4.0.0 || ^5.0.0" from eslint-plugin-jest@25.7.0
+        node_modules/eslint-plugin-jest
+          eslint-plugin-jest@"^25.3.0" from eslint-config-react-app@7.0.1
+          node_modules/eslint-config-react-app
+            eslint-config-react-app@"^7.0.1" from react-scripts@5.0.1
+            node_modules/react-scripts
+              react-scripts@"5.0.1" from the root project
+    tsutils@"^3.21.0" from @typescript-eslint/typescript-estree@5.62.0
+    node_modules/@typescript-eslint/typescript-estree
+      @typescript-eslint/typescript-estree@"5.62.0" from @typescript-eslint/parser@5.62.0
+      node_modules/@typescript-eslint/parser
+        peer @typescript-eslint/parser@"^5.0.0" from @typescript-eslint/eslint-plugin@5.62.0
+        node_modules/@typescript-eslint/eslint-plugin
+          @typescript-eslint/eslint-plugin@"^5.5.0" from eslint-config-react-app@7.0.1
+          node_modules/eslint-config-react-app
+            eslint-config-react-app@"^7.0.1" from react-scripts@5.0.1
+            node_modules/react-scripts
+              react-scripts@"5.0.1" from the root project
+          peerOptional @typescript-eslint/eslint-plugin@"^4.0.0 || ^5.0.0" from eslint-plugin-jest@25.7.0
+          node_modules/eslint-plugin-jest
+            eslint-plugin-jest@"^25.3.0" from eslint-config-react-app@7.0.1
+            node_modules/eslint-config-react-app
+              eslint-config-react-app@"^7.0.1" from react-scripts@5.0.1
+              node_modules/react-scripts
+                react-scripts@"5.0.1" from the root project
+        @typescript-eslint/parser@"^5.5.0" from eslint-config-react-app@7.0.1
+        node_modules/eslint-config-react-app
+          eslint-config-react-app@"^7.0.1" from react-scripts@5.0.1
+          node_modules/react-scripts
+            react-scripts@"5.0.1" from the root project
+      @typescript-eslint/typescript-estree@"5.62.0" from @typescript-eslint/type-utils@5.62.0
+      node_modules/@typescript-eslint/type-utils
+        @typescript-eslint/type-utils@"5.62.0" from @typescript-eslint/eslint-plugin@5.62.0
+        node_modules/@typescript-eslint/eslint-plugin
+          @typescript-eslint/eslint-plugin@"^5.5.0" from eslint-config-react-app@7.0.1
+          node_modules/eslint-config-react-app
+            eslint-config-react-app@"^7.0.1" from react-scripts@5.0.1
+            node_modules/react-scripts
+              react-scripts@"5.0.1" from the root project
+          peerOptional @typescript-eslint/eslint-plugin@"^4.0.0 || ^5.0.0" from eslint-plugin-jest@25.7.0
+          node_modules/eslint-plugin-jest
+            eslint-plugin-jest@"^25.3.0" from eslint-config-react-app@7.0.1
+            node_modules/eslint-config-react-app
+              eslint-config-react-app@"^7.0.1" from react-scripts@5.0.1
+              node_modules/react-scripts
+                react-scripts@"5.0.1" from the root project
+      @typescript-eslint/typescript-estree@"5.62.0" from @typescript-eslint/utils@5.62.0
+      node_modules/@typescript-eslint/utils
+        @typescript-eslint/utils@"5.62.0" from @typescript-eslint/eslint-plugin@5.62.0
+        node_modules/@typescript-eslint/eslint-plugin
+          @typescript-eslint/eslint-plugin@"^5.5.0" from eslint-config-react-app@7.0.1
+          node_modules/eslint-config-react-app
+            eslint-config-react-app@"^7.0.1" from react-scripts@5.0.1
+            node_modules/react-scripts
+              react-scripts@"5.0.1" from the root project
+          peerOptional @typescript-eslint/eslint-plugin@"^4.0.0 || ^5.0.0" from eslint-plugin-jest@25.7.0
+          node_modules/eslint-plugin-jest
+            eslint-plugin-jest@"^25.3.0" from eslint-config-react-app@7.0.1
+            node_modules/eslint-config-react-app
+              eslint-config-react-app@"^7.0.1" from react-scripts@5.0.1
+              node_modules/react-scripts
+                react-scripts@"5.0.1" from the root project
+        @typescript-eslint/utils@"5.62.0" from @typescript-eslint/experimental-utils@5.62.0
+        node_modules/@typescript-eslint/experimental-utils
+          @typescript-eslint/experimental-utils@"^5.0.0" from eslint-plugin-jest@25.7.0
+          node_modules/eslint-plugin-jest
+            eslint-plugin-jest@"^25.3.0" from eslint-config-react-app@7.0.1
+            node_modules/eslint-config-react-app
+              eslint-config-react-app@"^7.0.1" from react-scripts@5.0.1
+              node_modules/react-scripts
+                react-scripts@"5.0.1" from the root project
+        @typescript-eslint/utils@"5.62.0" from @typescript-eslint/type-utils@5.62.0
+        node_modules/@typescript-eslint/type-utils
+          @typescript-eslint/type-utils@"5.62.0" from @typescript-eslint/eslint-plugin@5.62.0
+          node_modules/@typescript-eslint/eslint-plugin
+            @typescript-eslint/eslint-plugin@"^5.5.0" from eslint-config-react-app@7.0.1
+            node_modules/eslint-config-react-app
+              eslint-config-react-app@"^7.0.1" from react-scripts@5.0.1
+              node_modules/react-scripts
+                react-scripts@"5.0.1" from the root project
+            peerOptional @typescript-eslint/eslint-plugin@"^4.0.0 || ^5.0.0" from eslint-plugin-jest@25.7.0
+            node_modules/eslint-plugin-jest
+              eslint-plugin-jest@"^25.3.0" from eslint-config-react-app@7.0.1
+              node_modules/eslint-config-react-app
+                eslint-config-react-app@"^7.0.1" from react-scripts@5.0.1
+                node_modules/react-scripts
+                  react-scripts@"5.0.1" from the root project
+        @typescript-eslint/utils@"^5.58.0" from eslint-plugin-testing-library@5.11.1
+        node_modules/eslint-plugin-testing-library
+          eslint-plugin-testing-library@"^5.0.1" from eslint-config-react-app@7.0.1
+          node_modules/eslint-config-react-app
+            eslint-config-react-app@"^7.0.1" from react-scripts@5.0.1
+            node_modules/react-scripts
+              react-scripts@"5.0.1" from the root project
+
+Could not resolve dependency:
+peerOptional typescript@"^3.2.1 || ^4" from react-scripts@5.0.1
+node_modules/react-scripts
+  react-scripts@"5.0.1" from the root project
+
+Conflicting peer dependency: typescript@4.9.5
+node_modules/typescript
+  peerOptional typescript@"^3.2.1 || ^4" from react-scripts@5.0.1
+  node_modules/react-scripts
+    react-scripts@"5.0.1" from the root project
+
+Fix the upstream dependency conflict, or retry
+this command with --force or --legacy-peer-deps
+to accept an incorrect (and potentially broken) dependency resolution.

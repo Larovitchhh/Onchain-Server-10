@@ -1,0 +1,92 @@
+'Log files:
+/root/.npm/_logs/2025-11-12T20_28_20_517Z-debug-0.log
+
+# npm resolution error report
+
+While resolving: react-scripts@5.0.1
+Found: typescript@5.8.3
+node_modules/typescript
+  peer typescript@"5.8.3" from @farcaster/quick-auth@0.0.6
+  node_modules/@farcaster/quick-auth
+    @farcaster/quick-auth@"^0.0.6" from @farcaster/miniapp-sdk@0.2.1
+    node_modules/@farcaster/miniapp-sdk
+      @farcaster/miniapp-sdk@"^0.2.1" from the root project
+  peerOptional typescript@">=5.4.0" from ox@0.4.4
+  node_modules/ox
+    ox@"^0.4.4" from @farcaster/miniapp-sdk@0.2.1
+    node_modules/@farcaster/miniapp-sdk
+      @farcaster/miniapp-sdk@"^0.2.1" from the root project
+    ox@"^0.4.4" from @farcaster/miniapp-core@0.4.1
+    node_modules/@farcaster/miniapp-core
+      @farcaster/miniapp-core@"0.4.1" from @farcaster/miniapp-sdk@0.2.1
+      node_modules/@farcaster/miniapp-sdk
+        @farcaster/miniapp-sdk@"^0.2.1" from the root project
+  peer typescript@">=5.3.3" from @solana/codecs-numbers@2.3.0
+  node_modules/@solana/codecs-numbers
+    @solana/codecs-numbers@"^2.1.0" from @solana/web3.js@1.98.4
+    node_modules/@solana/web3.js
+      @solana/web3.js@"^1.98.2" from @farcaster/miniapp-core@0.4.1
+      node_modules/@farcaster/miniapp-core
+        @farcaster/miniapp-core@"0.4.1" from @farcaster/miniapp-sdk@0.2.1
+        node_modules/@farcaster/miniapp-sdk
+          @farcaster/miniapp-sdk@"^0.2.1" from the root project
+  peer typescript@">=5.3.3" from @solana/codecs-core@2.3.0
+  node_modules/@solana/codecs-core
+    @solana/codecs-core@"2.3.0" from @solana/codecs-numbers@2.3.0
+    node_modules/@solana/codecs-numbers
+      @solana/codecs-numbers@"^2.1.0" from @solana/web3.js@1.98.4
+      node_modules/@solana/web3.js
+        @solana/web3.js@"^1.98.2" from @farcaster/miniapp-core@0.4.1
+        node_modules/@farcaster/miniapp-core
+          @farcaster/miniapp-core@"0.4.1" from @farcaster/miniapp-sdk@0.2.1
+          node_modules/@farcaster/miniapp-sdk
+            @farcaster/miniapp-sdk@"^0.2.1" from the root project
+  peer typescript@">=5.3.3" from @solana/errors@2.3.0
+  node_modules/@solana/errors
+    @solana/errors@"2.3.0" from @solana/codecs-numbers@2.3.0
+    node_modules/@solana/codecs-numbers
+      @solana/codecs-numbers@"^2.1.0" from @solana/web3.js@1.98.4
+      node_modules/@solana/web3.js
+        @solana/web3.js@"^1.98.2" from @farcaster/miniapp-core@0.4.1
+        node_modules/@farcaster/miniapp-core
+          @farcaster/miniapp-core@"0.4.1" from @farcaster/miniapp-sdk@0.2.1
+          node_modules/@farcaster/miniapp-sdk
+            @farcaster/miniapp-sdk@"^0.2.1" from the root project
+    @solana/errors@"2.3.0" from @solana/codecs-core@2.3.0
+    node_modules/@solana/codecs-core
+      @solana/codecs-core@"2.3.0" from @solana/codecs-numbers@2.3.0
+      node_modules/@solana/codecs-numbers
+        @solana/codecs-numbers@"^2.1.0" from @solana/web3.js@1.98.4
+        node_modules/@solana/web3.js
+          @solana/web3.js@"^1.98.2" from @farcaster/miniapp-core@0.4.1
+          node_modules/@farcaster/miniapp-core
+            @farcaster/miniapp-core@"0.4.1" from @farcaster/miniapp-sdk@0.2.1
+            node_modules/@farcaster/miniapp-sdk
+              @farcaster/miniapp-sdk@"^0.2.1" from the root project
+  peerOptional typescript@">=5.0.4" from abitype@1.1.1
+  node_modules/abitype
+    abitype@"^1.0.6" from ox@0.4.4
+    node_modules/ox
+      ox@"^0.4.4" from @farcaster/miniapp-sdk@0.2.1
+      node_modules/@farcaster/miniapp-sdk
+        @farcaster/miniapp-sdk@"^0.2.1" from the root project
+      ox@"^0.4.4" from @farcaster/miniapp-core@0.4.1
+      node_modules/@farcaster/miniapp-core
+        @farcaster/miniapp-core@"0.4.1" from @farcaster/miniapp-sdk@0.2.1
+        node_modules/@farcaster/miniapp-sdk
+          @farcaster/miniapp-sdk@"^0.2.1" from the root project
+
+Could not resolve dependency:
+peerOptional typescript@"^3.2.1 || ^4" from react-scripts@5.0.1
+node_modules/react-scripts
+  react-scripts@"5.0.1" from the root project
+
+Conflicting peer dependency: typescript@4.9.5
+node_modules/typescript
+  peerOptional typescript@"^3.2.1 || ^4" from react-scripts@5.0.1
+  node_modules/react-scripts
+    react-scripts@"5.0.1" from the root project
+
+Fix the upstream dependency conflict, or retry
+this command with --force or --legacy-peer-deps
+to accept an incorrect (and potentially broken) dependency resolution.

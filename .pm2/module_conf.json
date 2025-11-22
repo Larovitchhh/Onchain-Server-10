@@ -1,0 +1,5 @@
+{
+    "pm2": {
+        "env-file": "/root/onchainkms/backend/.env"
+    }
+}
